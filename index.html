@@ -1,5 +1,101 @@
-<h1>Reddo Screen Recorder</h1>
-<p><a href="https://sites.google.com/view/privacypolicyreddoscreenrecord/home">Privacy policy</a></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>appydo – Simple, useful Android apps</title>
+<meta name="description" content="appydo makes small, focused Android apps: Reddo Screen Recorder, Status Video Cutter, AimCore Pro and Scanbox.">
+<meta name="theme-color" content="#FFF8F0">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #FFF8F0; --text: #1C1917; --muted: #78716C; --line: #EDE4D8;
+    --red: #FFE4E1; --green: #DCFCE7; --violet: #EDE9FE; --blue: #E0E7FF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1A1614; --text: #F5F0EA; --muted: #A8A29E; --line: #2E2824;
+      --red: #3A2321; --green: #1C3326; --violet: #2A2440; --blue: #1F2647;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); text-align: center; }
+  a { color: inherit; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
 
-<h1>Status Video Cutter & Splitter</h1>
-<p><a href="https://sites.google.com/view/status-video-cutter-privacy/home">Privacy policy</a></p>
+  header { padding: 56px 0 40px; }
+  .logo { width: 72px; height: 72px; border-radius: 22px; margin: 0 auto 20px; background: #1C1917; color: #FFF8F0; display: grid; place-items: center; font-size: 38px; font-weight: 800; transform: rotate(-6deg); }
+  @media (prefers-color-scheme: dark) { .logo { background: #F5F0EA; color: #1A1614; } }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 10px; }
+  header p { color: var(--muted); font-size: 18px; margin: 0 auto; max-width: 560px; }
+
+  /* Four apps: 1 column on phones, 2 × 2 on tablets, one row on wide screens, so no card sits alone. */
+  .shelf { display: grid; grid-template-columns: 1fr; gap: 20px; padding: 16px 0 72px; }
+  @media (min-width: 520px) { .shelf { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 900px) { .shelf { grid-template-columns: repeat(4, 1fr); } }
+  .tile { border-radius: 28px; padding: 32px 20px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; }
+  .tile.red { background: var(--red); } .tile.green { background: var(--green); }
+  .tile.violet { background: var(--violet); } .tile.blue { background: var(--blue); }
+  .app-icon { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 10px 24px rgba(0, 0, 0, .12); margin-bottom: 8px; }
+  .app-icon.fallback { display: grid; place-items: center; background: #1C1917; color: #fff; font-size: 40px; font-weight: 800; }
+  .tile h2 { font-size: 18px; line-height: 1.3; margin: 0; }
+  .tile p { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
+  .play { margin-top: 8px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--text); color: var(--bg); font-weight: 700; font-size: 15px; text-decoration: none; }
+  .play.disabled { background: transparent; color: var(--muted); border: 1.5px dashed var(--muted); pointer-events: none; }
+  .legal { display: flex; gap: 12px; font-size: 13px; }
+  .legal a { color: var(--muted); }
+
+  footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="logo" aria-hidden="true">a</div>
+  <h1>Small apps that do one job well.</h1>
+  <p>Screen recording, video cutting, game setup and document scanning, for Android phones and tablets.</p>
+</header>
+
+<main class="wrap">
+  <section class="shelf" aria-label="Our apps">
+    <article class="tile red">
+      <img class="app-icon" alt="" src="https://play-lh.googleusercontent.com/eMqGBaFGUaDaE4hBkzNmBZ7fDI6xznoD_OvlShN3pCpSv4OjJZhO_UbUqqP1DNbkHdbWkX888boKgVUzTEtdgik=w240-h480-rw" onerror="this.outerHTML='&lt;span class=&quot;app-icon fallback&quot; aria-hidden=&quot;true&quot;&gt;R&lt;/span&gt;'">
+      <h2>Reddo Screen Recorder</h2>
+      <p>HD screen recording with audio. No watermark, no time limit.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.reddo.screen.recorder">Get on Play</a>
+      <div class="legal"><a href="https://sites.google.com/view/privacypolicyreddoscreenrecord/home">Privacy policy</a><a href="https://sites.google.com/view/privacypolicyreddoscreenrecord/terms-of-use">Terms</a></div>
+    </article>
+    <article class="tile green">
+      <img class="app-icon" alt="" src="https://play-lh.googleusercontent.com/UEHtPjcTc5DxlxaJJbaLDw8I7o_YMLoeW2GcplenN4_nFuqdpSVtWz3MggD81GjFScSgs7y6DxL6L5rqOnAO=w240-h480-rw" onerror="this.outerHTML='&lt;span class=&quot;app-icon fallback&quot; aria-hidden=&quot;true&quot;&gt;S&lt;/span&gt;'">
+      <h2>Status Video Cutter</h2>
+      <p>Auto-split videos for status, stories and shorts.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.status.videocutter">Get on Play</a>
+      <div class="legal"><a href="https://sites.google.com/view/status-video-cutter-privacy/home">Privacy policy</a><a href="https://sites.google.com/view/status-video-cutter-privacy/terms-and-conditions">Terms</a></div>
+    </article>
+    <article class="tile violet">
+      <img class="app-icon" alt="" src="https://play-lh.googleusercontent.com/5NIXaGaykjGBQzpCr7y0m6L-s6kbyQ181LuKst9vqe8h7qe77HfEwTrBnuxXVZkw2z7PoDX_wAv9HNPJ-m48ww=w240-h480-rw" onerror="this.outerHTML='&lt;span class=&quot;app-icon fallback&quot; aria-hidden=&quot;true&quot;&gt;A&lt;/span&gt;'">
+      <h2>AimCore Pro</h2>
+      <p>Tune sensitivity and customise your HUD for gaming.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.aimcore.sensitivityhud">Get on Play</a>
+      <div class="legal"><a href="https://sites.google.com/view/aimcore-pro-privacypolicy/home">Privacy policy</a><a href="https://sites.google.com/view/aimcore-terms/home">Terms</a></div>
+    </article>
+    <article class="tile blue">
+      <svg class="app-icon" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#2F5BEA"/>
+        <path d="M22 16h14l8 8v22a2 2 0 0 1-2 2H22a2 2 0 0 1-2-2V18a2 2 0 0 1 2-2z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M36 16v8h8M14 32h36" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2>Scanbox</h2>
+      <p>Scan documents and export them as PDF. Scans stay on your device.</p>
+      <span class="play disabled" aria-disabled="true">Coming soon</span>
+      <div class="legal"><a href="/scanbox/privacy.html">Privacy policy</a></div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  © 2026 appydo · <a href="https://play.google.com/store/apps/dev?id=5226990004203241166">All our apps on Google Play</a>
+</footer>
+
+</body>
+</html>
