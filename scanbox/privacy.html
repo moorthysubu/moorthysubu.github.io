@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanbox – Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #0F172A; background: #F6F7FB; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { color: #1F2937; }
+  .meta { color: #5B6475; margin: 0 0 24px; }
+  .summary { background: #E8EEFD; border-radius: 16px; padding: 16px 20px; }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  a { color: #2F5BEA; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #E4E7EE; }
+  th { color: #5B6475; font-weight: 600; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0B1020; color: #E5E9F2; }
+    p, li { color: #CBD2DF; }
+    .meta, th { color: #94A0B8; }
+    .summary { background: #1A2547; }
+    th, td { border-color: #26304A; }
+    a { color: #8FA8FF; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Scanbox (Android app <code>com.appydo.pdf.docscanner</code>) by appydo · Effective 22 December 2026</p>
+
+<div class="summary">
+  <strong>In short</strong>
+  <ul>
+    <li>Your scans, their names and their text stay on your device. We never receive them.</li>
+    <li>Nothing leaves your device unless you choose it: a share, an email, or a backup or a save to your own cloud account (Google Drive, Dropbox or Box).</li>
+    <li>Free users see ads from Google AdMob. Where the law requires it, we ask your consent first.</li>
+    <li>Anonymous usage data is off unless you turn it on, and never includes your documents.</li>
+    <li>Crash reports help us fix problems. They hold technical details only, and you can turn them off.</li>
+    <li>You don't need an account to use Scanbox.</li>
+  </ul>
+</div>
+
+<h2>Who we are</h2>
+<p>Scanbox is made by appydo. If you have a question about this policy or your data, write to
+<a href="mailto:droidtute@gmail.com">droidtute@gmail.com</a>.</p>
+
+<h2>Your documents</h2>
+<p>Pages you scan or import, the documents and folders you make, their names, tags and any text Scanbox
+recognises in them are stored only in Scanbox's private storage on your device. Text recognition and QR
+code reading run on your device. Documents you lock are encrypted on the device with a key kept in the
+Android Keystore. Scanbox keeps your documents out of Android's automatic cloud backup.</p>
+<p>Documents leave your device only when you do one of these:</p>
+<ul>
+  <li><strong>Share, email, print or save</strong> a document: it goes to the app or place you pick. That app's own privacy policy applies from then on.</li>
+  <li><strong>Save scans to your gallery</strong> (a setting you can turn on): copies go to your device's Pictures folder, where other apps you allow can see them.</li>
+  <li><strong>Back up to, or save documents in, your cloud accounts</strong> (optional, see below).</li>
+</ul>
+
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Camera</td><td>To scan pages and QR codes. Asked the first time you scan; images stay on your device.</td></tr>
+  <tr><td>Photos and files you pick</td><td>Through Android's own picker, only the images and PDFs you choose to import or open.</td></tr>
+  <tr><td>Internet and network state</td><td>For ads, the optional cloud backup and Save to Cloud, purchases, crash reports and the optional usage data.</td></tr>
+  <tr><td>Biometrics</td><td>To unlock with your fingerprint or face, if you turn it on. Handled by Android; Scanbox never sees your biometric data.</td></tr>
+</table>
+
+<h2>Optional Google Drive backup and PIN recovery</h2>
+<p>If you connect Google Drive, you sign in with your Google account and Scanbox asks only for access to the
+files it creates (<code>drive.file</code>). Your backups (the same archive as the on-device backup) are stored in a
+"Scanbox backups" folder in <em>your</em> Drive, along with the device model, the number of documents and a random
+installation id so each phone keeps its own copies. We don't run a server and never receive these backups.</p>
+<p>If you turn on <strong>Recover with Google</strong> for your PIN, Scanbox stores one random recovery key in your
+Drive's hidden app folder (<code>drive.appdata</code>), which only Scanbox can read. No documents are stored there.
+Turning recovery off deletes it. You can disconnect Drive in Settings at any time, and remove Scanbox's access in
+your Google account settings.</p>
+
+<h2>Optional Dropbox and Box accounts</h2>
+<p>If you add a Dropbox or Box account, you sign in on that service's own page in your browser; Scanbox never sees
+your password. The service gives Scanbox a sign-in token, which stays on your device, sealed with a key from
+Android's keystore, and is left out of device backups. On Dropbox, Scanbox can only reach its own folder
+(Apps › Scanbox). On Box, which has no such folder, Scanbox asks for access to your files and only ever uses a
+"Scanbox" folder it creates. Backups (named with the date, device model, number of documents and a short random
+installation id) and the documents you choose to save go into those folders, straight from your device to the
+service. We don't run a server and never receive them. Removing the account in Settings takes Scanbox's access
+back; the files stay in your account. The services' own privacy policies apply to what you store with them:
+<a href="https://www.dropbox.com/privacy">Dropbox</a>, <a href="https://www.box.com/legal/privacypolicy">Box</a>.</p>
+
+<h2>Ads</h2>
+<p>Scanbox is free with ads, shown by Google AdMob. Premium removes them. To show and measure ads, the Google
+Mobile Ads SDK collects information such as your device's advertising ID, IP address, device and app information
+and how you interact with ads, and shares it with Google and its advertising partners. In the European Economic
+Area, the UK, Switzerland and other places where the law requires it, Scanbox shows Google's consent form before
+any ad is requested, and "Ad privacy choices" in Settings lets you change your answer. You can also reset or delete
+your advertising ID in Android's settings. See
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+
+<h2>Optional usage data</h2>
+<p>If you agree (on a one-time card after your first export, or in Settings › Privacy), Scanbox sends anonymous
+usage data through Google Analytics for Firebase: which screens you open and fixed events, such as "a scan was saved,
+2–5 pages, mostly with the Magic filter", "the Compress tool ran", "an export finished, as a PDF, by sharing",
+"a purchase didn't go through because Google Play was unavailable", "a Dropbox backup failed because the storage
+is full", "signing in to Box was cancelled" or "saving failed with a file error". Page
+counts are sent as ranges and errors only as the kind of error. It never includes document names, contents,
+file paths, recognised text or anything you type. Advertising IDs and ad personalisation signals are turned off for this data. It is
+off until you turn it on, and turning it off stops collection and resets the data on your device.</p>
+
+<h2>Crash reports</h2>
+<p>When Scanbox stops unexpectedly or freezes, it sends a crash report through Firebase Crashlytics (Google): where
+in the app's code the problem happened, the app version, the Android version, the device model and similar technical
+details such as free memory. Before a report leaves your device, Scanbox removes the error messages from it, because
+they can contain file names. The same kind of report, with its messages removed in the same way, is sent when
+something fails that Scanbox recovers from, such as a save, an export, a backup or a cloud sign-in that couldn't
+finish. A dropped connection alone is not reported. Reports never include your documents, their names, file paths or recognised text, and
+never an account, email address or advertising ID. Crash reports are on by default; turn them off in
+Settings › Privacy › Send crash reports, which also deletes reports not yet sent. We use them only to find and fix
+bugs. Google Play may also report crashes to us through Android's own diagnostics, under Google's terms.</p>
+
+<h2>Purchases</h2>
+<p>Premium is sold through Google Play. Google handles payment; we never see your card or bank details. Scanbox
+reads from Google Play which Premium plan you own so it can unlock it on your devices.</p>
+
+<h2>Feedback and bug reports</h2>
+<p>"Send feedback" and "Report a bug" open your email app with a message to us. A bug report adds the app version,
+Android version and device model to the message, which you can see and edit before sending. We use your email only
+to reply.</p>
+
+<h2>Children</h2>
+<p>Scanbox is not directed at children under 13, and we don't knowingly collect personal information from them.</p>
+
+<h2>Keeping and deleting your data</h2>
+<ul>
+  <li>Your documents stay until you delete them. Deleted items go to the Trash and are removed for good after 30 days or when you empty it.</li>
+  <li>Uninstalling Scanbox deletes everything it stored on your device (except copies you saved to your gallery or Downloads, or shared).</li>
+  <li>Drive backups stay in your Drive until you delete them there.</li>
+  <li>Crash reports are kept for 90 days.</li>
+  <li>Ad and analytics data held by Google follows Google's retention rules. You can ask us to help with any request at the address above.</li>
+</ul>
+
+<h2>We don't sell your data</h2>
+<p>We don't sell personal information and don't use your documents for advertising or for training any model.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we'll update this page and the date above, and tell you in the app if the change is
+significant.</p>
+</main>
+</body>
+</html>
